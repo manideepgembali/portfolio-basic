@@ -1,6 +1,6 @@
 # portfolio-basic
 
-A single-page React + Vite portfolio for Mani Deep Gembali. It pulls selected public projects from your GitHub and presents them in a clean, modern UI.
+A single-page React + Vite portfolio for Manideep Gembali. It pulls selected public projects from your GitHub and presents them in a clean, modern UI.
 
 Included projects (sourced from your repo list):
 
