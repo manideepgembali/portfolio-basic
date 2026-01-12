@@ -1,0 +1,37 @@
+:root{
+  --bg:#0b1020; --card:#0f1724; --accent:#6ee7b7; --muted:#9fb0c6; --glass: rgba(255,255,255,0.04);
+}
+*{box-sizing:border-box}
+html,body,#root{height:100%}
+body{margin:0;font-family:Inter,ui-sans-serif,system-ui,Segoe UI,Roboto,Helvetica,Arial,"Noto Sans";background:linear-gradient(180deg,#071026 0%,#081226 100%);color:var(--muted);-webkit-font-smoothing:antialiased}
+.site-header{position:sticky;top:0;backdrop-filter:blur(6px);background:linear-gradient(180deg, rgba(10,14,22,0.6), rgba(10,14,22,0.3));border-bottom:1px solid rgba(255,255,255,0.03)}
+.nav-inner{max-width:1100px;margin:0 auto;display:flex;align-items:center;justify-content:space-between;padding:14px 20px}
+.logo{color:var(--accent);font-weight:700;text-decoration:none}
+.top-nav a{color:var(--muted);margin-left:18px;text-decoration:none}
+.container{max-width:1100px;margin:28px auto;padding:0 20px}
+.hero{display:grid;grid-template-columns:1fr 320px;gap:28px;align-items:center}
+.hero-inner h1{font-size:2.2rem;color:var(--accent);margin:0}
+.lead{color:#bfeadf;margin:8px 0}
+.summary{color:#9fb0c6;max-width:60ch}
+.cta-row{margin-top:14px}
+.btn{display:inline-block;padding:10px 14px;border-radius:10px;background:transparent;border:1px solid rgba(255,255,255,0.06);color:var(--muted);text-decoration:none}
+.btn.primary{background:linear-gradient(90deg,#4ade80,#06b6d4);color:#062021;border:0}
+.hero-visual .card{background:linear-gradient(180deg, rgba(255,255,255,0.03), rgba(255,255,255,0.01));padding:18px;border-radius:12px;border:1px solid rgba(255,255,255,0.03);color:#dff7ee}
+.section{margin-top:36px}
+.section h2{color:#cfeef1;margin-bottom:6px}
+.muted{color:#7f8da0}
+.grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(260px,1fr));gap:16px;margin-top:12px}
+.project{background:var(--card);padding:14px;border-radius:12px;border:1px solid var(--glass)}
+.project-head{display:flex;justify-content:space-between;align-items:flex-start}
+.lang{background:rgba(255,255,255,0.03);padding:4px 8px;border-radius:999px;margin-left:8px;font-size:12px}
+.project-desc{color:#9fb0c6}
+.project-actions{margin-top:12px}
+.skills-grid{display:flex;gap:10px;flex-wrap:wrap}
+.skill{background:rgba(255,255,255,0.03);padding:10px 12px;border-radius:10px}
+.site-footer{text-align:center;padding:28px 0;color:#6b7b8d}
+.card{background:rgba(255,255,255,0.03);padding:16px;border-radius:10px}
+
+@media (max-width:880px){
+  .hero{grid-template-columns:1fr}
+  .hero-visual{order:2}
+}
